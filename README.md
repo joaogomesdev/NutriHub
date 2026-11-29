@@ -8,33 +8,32 @@
 
 ### 🏫 Instituição
 
-| Informação                 | Dados                                         |
-| -------------------------- | --------------------------------------------- |
-| **Faculdade/Universidade** | `UNDB`                                        |
-| **Curso**                  | `Engenharia de Software`                      |
-| **Disciplina**             | `Programação Orientada a Objetos`             |
-| **Professor(a)**           | `Rondineli Seba`                              |
-| **Turma/Sala**             | `ESBN04`                                      |
-| **Período/Semestre**       | `4° Período`                                  |
+| Informação | Dados |
+|---|---|
+| **Faculdade/Universidade** | `UNDB` |
+| **Curso** | `Engenharia de Software` |
+| **Disciplina** | `Programação Orientada a Objetos` |
+| **Professor(a)** | `Rondineli Seba` |
+| **Turma/Sala** | `ESBN04` |
+| **Período/Semestre** | `4° Período` |
 
 ### 👥 Equipe
 
-| Integrante             | Função no projeto | Responsabilidades                                                            |
-| ---------------------- | ----------------- | ---------------------------------------------------------------------------- |
-| `João Lucas Gomes`     | `Tech Lead`       | `Coordena as decisões técnicas e a organização do desenvolvimento`           |
-| `João Lucas Gomes`     | `DevOps`          | `Gerencia versionamento, ambientes, integração e infraestrutura do projeto.` |
-| `Lucas Saldanha`       | `Front End`       | `Desenvolve a interface e a experiência visual do usuário.`                  |
-| `Asafe Siva`           | `Back End`        | `Desenvolve a lógica do sistema e a comunicação com o banco de dados.`       |
-| `Jaylon Coelho`        | `QA`              | `Testa o sistema e identifica erros e problemas`                             |
+| Integrante | Função no projeto | Responsabilidades |
+|---|---|---|
+| `João Lucas Gomes` | `Tech Lead` | Coordena as decisões técnicas e a organização do desenvolvimento. |
+| `João Lucas Gomes` | `DevOps` | Gerencia versionamento, ambientes, integração e infraestrutura do projeto. |
+| `Lucas Saldanha` | `Front End` | Desenvolve a interface e a experiência visual do usuário. |
+| `Asafe Silva` | `Back End` | Desenvolve a lógica do sistema e a comunicação com o banco de dados. |
+| `Jaylon Coelho` | `QA` | Testa o sistema e identifica erros e problemas. |
 
 ### 📋 Identificação
 
-| Informação          | Dados              |
-| ------------------- | ------------------ |
-| **Nome do projeto** | NutriHub           |
-| **Versão**          | 1.0                |
-| **Status**          | Em desenvolvimento |
-| **Data de início**  | `25/09/2026`       |
+| Informação | Dados |
+|---|---|
+| **Nome do projeto** | NutriHub |
+| **Versão** | 1.1 |
+| **Data de início** | `25/09/2026` |
 
 ---
 
@@ -42,13 +41,11 @@
 
 O **NutriHub** é uma aplicação destinada a auxiliar usuários na organização e no acompanhamento de suas rotinas alimentares.
 
-A plataforma permitirá que o usuário crie uma conta, responda a um questionário inicial com informações relacionadas à sua rotina e objetivos alimentares e, a partir dessas informações, tenha acesso a um plano personalizado.
+A plataforma permite que o usuário crie uma conta, responda a um questionário inicial com informações relacionadas à sua rotina e aos seus objetivos alimentares e tenha acesso a recursos de acompanhamento.
 
-O sistema contará com um **dashboard**, no qual o usuário poderá visualizar sua rotina alimentar, acompanhar seu progresso e consultar informações relacionadas ao seu plano.
+O sistema conta com um **dashboard**, no qual o usuário pode visualizar informações relacionadas à sua rotina alimentar, acompanhar seu progresso e consultar seu plano alimentar.
 
-Além disso, o NutriHub contará com uma **inteligência artificial que atuará como assistente virtual**, auxiliando o usuário durante o acompanhamento de sua rotina alimentar.
-
-> **Observação:** a inteligência artificial será apresentada de forma explícita como IA e não como um nutricionista humano. O sistema tem como objetivo auxiliar na organização e no acompanhamento da rotina alimentar.
+O objetivo é centralizar informações importantes em um único ambiente digital, facilitando a organização e o acompanhamento dos hábitos alimentares.
 
 ---
 
@@ -56,18 +53,18 @@ Além disso, o NutriHub contará com uma **inteligência artificial que atuará 
 
 O NutriHub é destinado principalmente a:
 
-> **Pessoas que desejam organizar, acompanhar e melhorar sua rotina alimentar por meio de uma plataforma digital personalizada.**
+> **Pessoas que desejam organizar, acompanhar e melhorar sua rotina alimentar por meio de uma plataforma digital.**
 
 O projeto será direcionado ao usuário final, não sendo prevista, nesta versão, uma interface específica para nutricionistas.
 
 ### Público-alvo
 
-| Público                                                    | Necessidade                                   |
-| ---------------------------------------------------------- | --------------------------------------------- |
-| Pessoas que desejam organizar sua alimentação              | Centralizar informações e rotina              |
-| Pessoas que desejam acompanhar seu progresso               | Visualizar evolução e histórico               |
-| Pessoas que possuem dificuldade em manter uma rotina       | Receber organização e acompanhamento          |
-| Usuários interessados em tecnologia aplicada à alimentação | Utilizar uma plataforma digital personalizada |
+| Público | Necessidade |
+|---|---|
+| Pessoas que desejam organizar sua alimentação | Centralizar informações e rotina |
+| Pessoas que desejam acompanhar seu progresso | Visualizar evolução e histórico |
+| Pessoas que possuem dificuldade em manter uma rotina | Receber organização e acompanhamento |
+| Usuários interessados em tecnologia aplicada à alimentação | Utilizar uma plataforma digital |
 
 ---
 
@@ -86,38 +83,36 @@ flowchart LR
     A["Rotina alimentar desorganizada"] --> B["Dificuldade de acompanhamento"]
     B --> C["Informações dispersas"]
     C --> D["NutriHub"]
-    D --> E["Plano personalizado"]
+    D --> E["Plano alimentar"]
     D --> F["Dashboard"]
     D --> G["Acompanhamento do progresso"]
-    D --> H["Assistente de IA"]
 ```
 
 ---
 
 # ⚙️ 5. Funcionamento do Sistema
 
-O funcionamento inicial do NutriHub será baseado no seguinte fluxo:
+O funcionamento do NutriHub será baseado no seguinte fluxo:
 
 ```mermaid
 flowchart TD
     A["Usuário inicia o NutriHub"] --> B{"Possui uma conta?"}
-    
+
     B -- "Não" --> C["Criar conta"]
     C --> D["Responder questionário inicial"]
-    
+
     B -- "Sim" --> E["Realizar login"]
-    
+
     D --> F["Processamento das informações"]
     E --> G["Acessar plataforma"]
-    
-    F --> H["Plano alimentar personalizado"]
-    G --> H
-    
-    H --> I["Dashboard"]
+
+    F --> H["Disponibilização das informações do usuário"]
+    G --> I["Dashboard"]
+    H --> I
+
     I --> J["Acompanhar rotina"]
     I --> K["Visualizar progresso"]
-    I --> L["Consultar plano"]
-    I --> M["Interagir com a IA"]
+    I --> L["Consultar plano alimentar"]
 ```
 
 ### Jornada do usuário
@@ -125,42 +120,37 @@ flowchart TD
 1. O usuário inicia o NutriHub.
 2. Cria uma conta ou realiza login.
 3. Caso seja um novo usuário, responde ao questionário inicial.
-4. As informações são processadas pelo sistema.
-5. O sistema disponibiliza um plano alimentar personalizado.
-6. O usuário acessa seu dashboard.
-7. O usuário acompanha sua rotina e progresso.
-8. O usuário pode interagir com o assistente de inteligência artificial.
+4. As informações fornecidas são processadas pelo sistema.
+5. O usuário acessa seu dashboard.
+6. O usuário acompanha sua rotina e seu progresso.
+7. O usuário consulta as informações relacionadas ao seu plano alimentar.
 
 ---
 
 # 🏗️ 6. Arquitetura do Projeto
 
-O NutriHub será desenvolvido utilizando uma arquitetura composta por **frontend, backend, banco de dados e módulo de inteligência artificial**.
+O NutriHub utiliza uma arquitetura composta por **frontend, backend e banco de dados**.
 
 ```mermaid
 flowchart TD
-    U["👤 Usuário"] --> F["🖥️ Frontend<br/>Next.js + React + TypeScript"]
-    
+    U["👤 Usuário"] --> F["🖥️ Frontend<br/>HTML + CSS + JavaScript"]
+
     F --> API["🔌 API<br/>Python + FastAPI"]
-    
+
     API --> DB["🗄️ MySQL"]
-    API --> AI["🤖 Módulo de IA<br/>Python"]
-    
+
     DB --> API
-    AI --> API
-    
     API --> F
 ```
 
 ### Componentes da arquitetura
 
-| Componente              | Tecnologia                   | Responsabilidade                                     |
-| ----------------------- | ---------------------------- | ---------------------------------------------------- |
-| Frontend                | Next.js + React + TypeScript | Interface utilizada pelo usuário                     |
-| Backend                 | Python + FastAPI             | Regras do sistema e comunicação entre os componentes |
-| Banco de dados          | MySQL                        | Armazenamento dos dados                              |
-| Inteligência Artificial | Python                       | Funcionamento do assistente virtual                  |
-| Versionamento           | Git + GitHub                 | Controle de versões e colaboração                    |
+| Componente | Tecnologia | Responsabilidade |
+|---|---|---|
+| Frontend | HTML, CSS e JavaScript | Interface utilizada pelo usuário |
+| Backend | Python + FastAPI | Regras do sistema e comunicação entre os componentes |
+| Banco de dados | MySQL | Armazenamento dos dados |
+| Versionamento | Git + GitHub | Controle de versões e colaboração |
 
 ### Comunicação entre os componentes
 
@@ -170,14 +160,11 @@ sequenceDiagram
     participant F as Frontend
     participant A as FastAPI
     participant DB as MySQL
-    participant IA as Inteligência Artificial
 
     U->>F: Interage com a aplicação
     F->>A: Envia requisição
-    A->>DB: Consulta/atualiza dados
+    A->>DB: Consulta ou atualiza dados
     DB-->>A: Retorna informações
-    A->>IA: Solicita processamento quando necessário
-    IA-->>A: Retorna resultado
     A-->>F: Envia resposta
     F-->>U: Exibe informações
 ```
@@ -186,20 +173,16 @@ sequenceDiagram
 
 # 💻 7. Tecnologias e Linguagens
 
-| Área           | Tecnologia | Utilização                                           |
-| -------------- | ---------- | ---------------------------------------------------- |
-| Estrutura      | HTML       | Estrutura da interface                               |
-| Estilização    | CSS        | Aparência e estilização                              |
-| Linguagem      | JavaScript | Lógica e interações do frontend                      |
-| Linguagem      | TypeScript | Tipagem e organização do frontend                    |
-| Biblioteca     | React      | Construção dos componentes da interface              |
-| Framework      | Next.js    | Desenvolvimento da aplicação web                     |
-| Backend        | Python     | Desenvolvimento da lógica do servidor                |
-| API            | FastAPI    | Criação da API                                       |
-| Banco de dados | MySQL      | Armazenamento dos dados                              |
-| IA             | Python     | Desenvolvimento do módulo de inteligência artificial |
-| Versionamento  | Git        | Controle de versões                                  |
-| Colaboração    | GitHub     | Trabalho em equipe e gerenciamento do código         |
+| Área | Tecnologia | Utilização |
+|---|---|---|
+| Estrutura | HTML | Estrutura da interface |
+| Estilização | CSS | Aparência e estilização |
+| Linguagem | JavaScript | Lógica e interações do frontend |
+| Linguagem | Python | Desenvolvimento da lógica do servidor |
+| Framework | FastAPI | Criação e gerenciamento da API |
+| Banco de dados | MySQL | Armazenamento dos dados |
+| Versionamento | Git | Controle de versões |
+| Colaboração | GitHub | Trabalho em equipe e gerenciamento do código |
 
 ---
 
@@ -211,14 +194,13 @@ Ele será responsável por armazenar e organizar as informações necessárias p
 
 ### Entidades previstas
 
-| Entidade          | Responsabilidade                                        |
-| ----------------- | ------------------------------------------------------- |
-| Usuário           | Dados da conta e perfil                                 |
-| Questionário      | Informações fornecidas pelo usuário no cadastro         |
-| Plano Alimentar   | Dados relacionados ao plano do usuário                  |
-| Rotina            | Atividades e informações da rotina alimentar            |
-| Progresso         | Registro da evolução do usuário                         |
-| Interações com IA | Informações relacionadas às interações com o assistente |
+| Entidade | Responsabilidade |
+|---|---|
+| Usuário | Dados da conta e perfil |
+| Questionário | Informações fornecidas pelo usuário no cadastro |
+| Plano Alimentar | Dados relacionados ao plano do usuário |
+| Rotina | Atividades e informações da rotina alimentar |
+| Progresso | Registro da evolução do usuário |
 
 > **Observação:** essas entidades representam uma proposta inicial. A estrutura definitiva do banco de dados será definida durante o desenvolvimento do projeto.
 
@@ -230,7 +212,6 @@ erDiagram
     USUARIO ||--o{ PLANO_ALIMENTAR : possui
     USUARIO ||--o{ ROTINA : acompanha
     USUARIO ||--o{ PROGRESSO : registra
-    USUARIO ||--o{ INTERACAO_IA : realiza
 ```
 
 ---
@@ -239,26 +220,23 @@ erDiagram
 
 A principal API do NutriHub será desenvolvida utilizando **FastAPI e Python**.
 
-Ela funcionará como intermediária entre o frontend, banco de dados e módulo de inteligência artificial.
+Ela funcionará como intermediária entre o frontend e o banco de dados, recebendo solicitações da aplicação, processando informações e retornando respostas ao usuário.
 
 ```mermaid
 flowchart LR
-    F["Frontend<br/>Next.js + React"] --> API["FastAPI"]
+    F["Frontend<br/>HTML + CSS + JavaScript"] --> API["FastAPI"]
     API --> DB["MySQL"]
-    API --> IA["IA em Python"]
     DB --> API
-    IA --> API
     API --> F
 ```
 
 ### Responsabilidades da API
 
-| Comunicação        | Responsabilidade                             |
-| ------------------ | -------------------------------------------- |
+| Comunicação | Responsabilidade |
+|---|---|
 | Frontend → FastAPI | Enviar informações e solicitações do usuário |
-| FastAPI → MySQL    | Consultar e armazenar dados                  |
-| FastAPI → IA       | Enviar informações para processamento        |
-| FastAPI → Frontend | Retornar informações para a interface        |
+| FastAPI → MySQL | Consultar e armazenar dados |
+| FastAPI → Frontend | Retornar informações para a interface |
 
 ### Exemplos iniciais de endpoints
 
@@ -269,7 +247,6 @@ GET  /perfil
 POST /questionario
 GET  /rotina
 GET  /progresso
-POST /ia
 ```
 
 > Os endpoints apresentados são exemplos iniciais e poderão ser alterados conforme a evolução da aplicação.
@@ -278,56 +255,45 @@ POST /ia
 
 # 📁 10. Estrutura do Projeto
 
-A estrutura inicial proposta para o projeto é:
+A organização atual do repositório está dividida nas seguintes pastas e arquivos:
 
 ```text
 NutriHub/
 │
-├── frontend/                  # Interface da aplicação
-│   ├── components/            # Componentes reutilizáveis
-│   ├── pages/                 # Páginas da aplicação
-│   ├── public/                # Arquivos públicos
-│   └── ...
+├── .vscode/                   # Configurações do ambiente de desenvolvimento
 │
-├── backend/                   # API e lógica do sistema
-│   ├── routes/                # Endpoints da API
-│   ├── models/                # Modelos de dados
-│   ├── services/              # Regras e serviços da aplicação
-│   ├── database/              # Conexão e configuração do MySQL
-│   └── main.py                # Inicialização da API
+├── BACK/                      # Arquivos do backend
+│   └── app/                   # Aplicação backend
 │
-├── ai/                        # Módulo de inteligência artificial
-│   ├── models/                # Modelos utilizados pela IA
-│   ├── services/              # Serviços e lógica da IA
-│   └── main.py                # Inicialização do módulo de IA
+├── BD/                        # Arquivos relacionados ao banco de dados
 │
-├── tests/                     # Testes do sistema
+├── DOCS/                      # Documentação do projeto
 │
-├── docs/                      # Documentação técnica
+├── FRONT/                     # Arquivos do frontend
+│
+├── QA/                        # Arquivos relacionados aos testes e qualidade
 │
 ├── .gitignore                 # Arquivos ignorados pelo Git
 ├── README.md                  # Documentação principal
+├── migrar_relacionamento.py   # Script de migração de relacionamento
 └── requirements.txt           # Dependências Python
 ```
 
 ### Organização das principais pastas
 
-| Pasta/arquivo      | Função                                       |
-| ------------------ | -------------------------------------------- |
-| `frontend/`        | Interface utilizada pelo usuário             |
-| `backend/`         | API e lógica principal do sistema            |
-| `routes/`          | Endpoints da API                             |
-| `models/`          | Modelos de dados                             |
-| `services/`        | Regras e serviços da aplicação               |
-| `database/`        | Configuração do banco de dados               |
-| `ai/`              | Código relacionado à inteligência artificial |
-| `tests/`           | Testes da aplicação                          |
-| `docs/`            | Documentação técnica                         |
-| `.gitignore`       | Arquivos que não devem ser enviados ao Git   |
-| `README.md`        | Documentação principal                       |
-| `requirements.txt` | Dependências Python                          |
-
-> **Observação:** a estrutura apresentada é inicial e poderá ser modificada conforme o projeto evoluir.
+| Pasta/arquivo | Função |
+|---|---|
+| `.vscode/` | Configurações do ambiente de desenvolvimento |
+| `BACK/` | Organização dos arquivos do backend |
+| `BACK/app/` | Aplicação backend |
+| `BD/` | Arquivos relacionados ao banco de dados |
+| `DOCS/` | Documentação técnica e acadêmica |
+| `FRONT/` | Arquivos da interface do usuário |
+| `QA/` | Materiais relacionados à qualidade e aos testes |
+| `.gitignore` | Arquivos que não devem ser enviados ao Git |
+| `README.md` | Documentação principal do projeto |
+| `migrar_relacionamento.py` | Script de migração de relacionamento |
+| `requirements.txt` | Dependências Python do projeto |
 
 ---
 
@@ -335,18 +301,17 @@ NutriHub/
 
 ## Objetivo Geral
 
-Desenvolver o **NutriHub**, uma aplicação destinada a auxiliar usuários na organização e no acompanhamento de suas rotinas alimentares, oferecendo um ambiente centralizado para visualização do plano alimentar, acompanhamento do progresso e interação com uma inteligência artificial.
+Desenvolver o **NutriHub**, uma aplicação destinada a auxiliar usuários na organização e no acompanhamento de suas rotinas alimentares, oferecendo um ambiente centralizado para visualização do plano alimentar, acompanhamento do progresso e gerenciamento de informações relacionadas à alimentação.
 
 ## Objetivos Específicos
 
 * Permitir que o usuário crie e gerencie sua conta.
 * Coletar informações do usuário por meio de um questionário inicial.
-* Gerar uma rotina alimentar personalizada com base nas informações fornecidas.
+* Disponibilizar informações relacionadas à rotina alimentar do usuário.
 * Disponibilizar um dashboard para acompanhamento da rotina e do progresso.
 * Permitir o registro e acompanhamento das atividades relacionadas à alimentação.
-* Disponibilizar uma inteligência artificial como assistente virtual.
 * Armazenar e organizar os dados do usuário de forma estruturada.
-* Integrar frontend, backend, banco de dados e inteligência artificial.
+* Integrar frontend, backend e banco de dados.
 * Aplicar conceitos de desenvolvimento de software, APIs, banco de dados, versionamento e trabalho colaborativo.
 
 ---
@@ -360,18 +325,16 @@ flowchart TD
     C --> D["Processamento das informações"]
     D --> E["Plano alimentar"]
     E --> F["Dashboard"]
-    
+
     F --> G["Rotina alimentar"]
     F --> H["Acompanhamento do progresso"]
-    F --> I["Assistente de IA"]
-    
-    G --> J["Banco de dados"]
-    H --> J
-    I --> K["IA em Python"]
-    
-    J --> L["FastAPI"]
-    K --> L
-    L --> F
+
+    G --> I["FastAPI"]
+    H --> I
+
+    I --> J["Banco de dados"]
+    J --> I
+    I --> F
 ```
 
 ---
@@ -394,33 +357,11 @@ flowchart LR
 
 ---
 
-# 🚀 Status do Projeto
-
-🟡 **Em desenvolvimento**
-
-O projeto encontra-se em fase de planejamento e definição de arquitetura, tecnologias e funcionalidades.
-
-As próximas etapas envolverão:
-
-* [ ] Definição completa dos requisitos
-* [ ] Definição da identidade visual
-* [ ] Modelagem do banco de dados
-* [ ] Criação do projeto frontend
-* [ ] Criação da API
-* [ ] Implementação do banco de dados
-* [ ] Desenvolvimento do módulo de IA
-* [ ] Integração entre frontend e backend
-* [ ] Implementação do dashboard
-* [ ] Testes
-* [ ] Deploy da aplicação
-
----
-
 # 📚 Observações
 
-O NutriHub é um projeto acadêmico desenvolvido com o objetivo de aplicar conhecimentos de desenvolvimento de software, desenvolvimento web, APIs, bancos de dados, inteligência artificial, controle de versão e trabalho colaborativo.
+O NutriHub é um projeto acadêmico desenvolvido com o objetivo de aplicar conhecimentos de desenvolvimento de software, desenvolvimento web, APIs, bancos de dados, controle de versão e trabalho colaborativo.
 
-A inteligência artificial presente no sistema possui caráter de **assistente virtual** e não representa um nutricionista humano ou substitui acompanhamento profissional especializado.
+A plataforma tem como finalidade auxiliar na organização e no acompanhamento da rotina alimentar, não substituindo a orientação de profissionais especializados em nutrição.
 
 ---
 
@@ -428,7 +369,7 @@ A inteligência artificial presente no sistema possui caráter de **assistente v
 
 **Equipe NutriHub**
 
-> `João Gomes` • `Tech Lead e DevOps`
-> `Lucas Saldanha` • `Front End`
-> `Asafe Silva` • `Back End`
+> `João Gomes` • `Tech Lead e DevOps`  
+> `Lucas Saldanha` • `Front End`  
+> `Asafe Silva` • `Back End`  
 > `Jaylon Coelho` • `QA`
