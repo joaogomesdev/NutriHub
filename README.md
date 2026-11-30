@@ -2,6 +2,20 @@
 
 > **Plataforma para organização e acompanhamento de rotinas alimentares**
 
+## 🚀 Acesse a plataforma
+
+**Link de acesso:** [nutrihub-ashen.vercel.app](https://nutrihub-ashen.vercel.app/)
+
+### Como começar a utilizar
+
+1. Acesse a plataforma pelo link acima.
+2. Crie sua conta preenchendo os dados solicitados.
+3. Realize o questionário inicial com suas informações.
+4. Após concluir o cadastro, acesse o dashboard.
+5. Explore as funcionalidades disponíveis para organizar e acompanhar sua rotina alimentar.
+
+> **Dica:** utilize os dados informados no cadastro para realizar seus próximos acessos à plataforma.
+
 ---
 
 ## 📌 1. Informações do Projeto
